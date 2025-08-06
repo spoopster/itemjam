@@ -1,0 +1,12 @@
+<items gfxroot="gfx/items/" version="1" deathanm2="gfx/death_items.anm2" >
+
+    <!-- ITEMS -->
+    <passive id="0" name="Strange Mask"
+        description="DMG down + poison tears"
+        gfx="misk.png"
+        quality="2"
+        tags="offensive summonable"
+        cache="damage tearflag"
+    />
+
+</items>
