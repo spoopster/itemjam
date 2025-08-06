@@ -1,0 +1,19 @@
+<ItemPools>
+    <Pool Name="treasure">
+        <Item Name="Strange Mask"/>
+    </Pool>
+    <Pool Name="greedTreasure">
+        <Item Name="Strange Mask"/>
+    </Pool>
+
+    <Pool Name="secret">
+        <Item Name="Strange Mask"/>
+    </Pool>
+    <Pool Name="greedSecret">
+        <Item Name="Strange Mask"/>
+    </Pool>
+
+    <Pool Name="craneGame">
+        <Item Name="Strange Mask"/>
+    </Pool>
+</ItemPools>
