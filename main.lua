@@ -42,7 +42,7 @@ local function miskPoisonedUpdate(_, npc)
     end
     if(npc:GetPoisonDamageTimer()==22) then
         local fd = math.floor(pl.MaxFireDelay)
-        fd = 20-math.min(math.max(fd*POISON_TICK_DELAY_TEARS_MULT,3), 19)
+        fd = 20-math.min(math.max(math.floor(fd*POISON_TICK_DELAY_TEARS_MULT),3), 19)
 
         npc:SetPoisonDamageTimer(2+fd)
     end
